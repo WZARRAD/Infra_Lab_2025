@@ -1,0 +1,47 @@
+# Ignore temporary system files
+*.log
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+Thumbs.db
+
+# Ignore ISO files and disk images
+*.iso
+*.img
+*.vmdk
+*.qcow2
+
+# Ignore archives and compressed files
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# Ignore binaries and executables
+*.exe
+*.msi
+*.dll
+*.bin
+*.out
+
+# Ignore IDE/editor-specific files
+*.vscode/*
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Ignore configuration backups
+*.old
+*.cfg.bak
+*.conf.bak
+
+# Ignore generated files or artifacts
+*.deb
+*.rpm
+*.pyc
+*.class
+node_modules/
+dist/
+build/
